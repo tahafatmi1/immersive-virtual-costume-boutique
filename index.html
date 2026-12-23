@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Costume Annex | Step into a virtual costume boutique in Thousand Oaks, CA</title>
+    <meta
+      name="description"
+      content="Walk through the Costume Annex virtual boutique: Victorian gowns, Titanic-era dresses, 1920s Gatsby, medieval, Renaissance and theatrical costumes to rent or buy in Thousand Oaks, California. Call 805-444-1012."
+    />
+    <meta name="theme-color" content="#1a0f12" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Costume Annex | Step into a world of costumes" />
+    <meta
+      property="og:description"
+      content="Explore the rails, meet the mannequins and see yourself in the costume. A virtual walk through Costume Annex in Thousand Oaks, California."
+    />
+    <meta property="og:image" content="./images/scene/victorian.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23491D2B'/%3E%3Cpath d='M13 17c6 3 13 3 19 0v14c0 8-4 14-9.500 16C17 45 13 39 13 31z' fill='%23C5A46D'/%3E%3Cpath d='M32 23c6 3 13 3 19 0v14c0 8-4 13-9.500 15C36 50 32 45 32 37z' fill='%23F3EBDD'/%3E%3Cpath d='M18 26h4M25 26h4M18 34c2 4 8 4 10 0' stroke='%23491D2B' stroke-width='2.400' fill='none' stroke-linecap='round'/%3E%3Cpath d='M37 32h4M44 32h4M37 44c2-4 8-4 10 0' stroke='%23491D2B' stroke-width='2.400' fill='none' stroke-linecap='round'/%3E%3C/svg%3E"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ClothingStore",
+        "name": "Costume Annex",
+        "alternateName": "Costume Annex & A Walk Thru Time Vintage Boutique",
+        "description": "Theatrical specialty costume rentals and vintage clothing, from Biblical times to the 1980s.",
+        "telephone": "+1-805-444-1012",
+        "url": "https://www.costumeannex.com/",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1169 E. Thousand Oaks Blvd.",
+          "addressLocality": "Thousand Oaks",
+          "addressRegion": "CA",
+          "postalCode": "91362",
+          "addressCountry": "US"
+        },
+        "openingHoursSpecification": [
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Wednesday", "Thursday", "Friday"], "opens": "11:00", "closes": "18:00" },
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "11:00", "closes": "15:00" }
+        ],
+        "sameAs": [
+          "https://www.facebook.com/Costumeannexandvintage/",
+          "https://www.instagram.com/costumeannex/",
+          "https://awalkthrutimevintage.com/"
+        ]
+      }
+    </script>
+    <style>
+      /* Painted before the app loads: the house curtain */
+      #house-curtain{position:fixed;inset:0;z-index:200;display:grid;place-items:center;background:#1a0f12;color:#c5a46d;font-family:"Bodoni Moda Variable",Didot,"Bodoni MT",Georgia,serif;transition:opacity .9s ease,visibility .9s;}
+      #house-curtain::before,#house-curtain::after{content:"";position:absolute;top:0;bottom:0;width:50.5%;background:repeating-linear-gradient(90deg,#2a0c17 0,#5d1a2f 2.6vw,#74233b 3.4vw,#3c1120 5.6vw,#2a0c17 6.4vw);transition:transform 1.5s cubic-bezier(.7,0,.2,1);}
+      #house-curtain::before{left:0}
+      #house-curtain::after{right:0}
+      #house-curtain p{position:relative;z-index:1;margin:0;font-size:clamp(1.6rem,4vw,2.6rem);letter-spacing:.01em;text-align:center;text-shadow:0 2px 24px #1a0f12;transition:opacity .4s}
+      #house-curtain.raised{opacity:0;visibility:hidden;pointer-events:none;transition-delay:.9s}
+      #house-curtain.raised::before{transform:translateX(-100%)}
+      #house-curtain.raised::after{transform:translateX(100%)}
+      #house-curtain.raised p{opacity:0}
+      @media (prefers-reduced-motion:reduce){#house-curtain::before,#house-curtain::after{transition:none}}
+    </style>
+  </head>
+  <body>
+    <div id="house-curtain" aria-hidden="true"><p>Costume Annex</p></div>
+    <div id="root"></div>
+    <noscript>
+      <div style="position:relative;z-index:300;max-width:40rem;margin:0 auto;padding:3rem 1.5rem;background:#f3ebdd;color:#38271f;font-family:Georgia,serif">
+        <h1>Costume Annex</h1>
+        <p>Theatrical specialty costume rentals and vintage clothing. 1169 E. Thousand Oaks Blvd., Thousand Oaks, CA 91362.</p>
+        <p>Call <a href="tel:+18054441012">805-444-1012</a>. This virtual boutique needs JavaScript to open its doors.</p>
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
